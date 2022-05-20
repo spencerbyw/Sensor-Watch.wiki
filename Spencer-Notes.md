@@ -22,7 +22,7 @@ Rebuild and launch dev server
 Build UF2 file (`watch.uf2` is inside the build folder after this)
 `rm -rf build && make`
 
-# Other
+# Installing supporting software packages
 - Install `emmake` with `brew install emscripten`
 - How to install ARM GNU Toolchain on Ubuntu: https://lindevs.com/install-gnu-arm-embedded-toolchain-on-ubuntu/
   - This worked on WSL2 on windows. I don't think the `make install` command to upload to the watch worked though, I always had to drag and drop the UF2 which is ok
